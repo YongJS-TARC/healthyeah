@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293143238043",
+    "project_id": "healthyeah",
+    "storage_bucket": "healthyeah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293143238043:android:29a32139dd0422420bfd3e",
+        "android_client_info": {
+          "package_name": "com.example.healthyeah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDfS5cnmT0XQxglyL7IpzpXLPz_NCDCRSw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
